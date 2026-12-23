@@ -33,7 +33,7 @@ class MainTabBarViewController: UITabBarController {
             checkedForUpdates = true
             
             let defaultSession = URLSession(configuration: .default)
-            defaultSession.configuration.requestCachePolicy = NSURLRequest.CachePolicy.reloadIgnoringCacheData
+            defaultSession.configuration.requestCachePolicy = URLRequest.CachePolicy.reloadIgnoringCacheData
             
             let dataTask: URLSessionDataTask?
             let url = URL(string: updatesURL)
@@ -48,8 +48,8 @@ class MainTabBarViewController: UITabBarController {
                         if ver_cmp == .orderedDescending  {
                             let message = "A newer version of the application is available. Download it from \(updateData.download_url)"
                             let title = "Update Available"
-                            let alert = UIAlertController(title: title, message: message, preferredStyle: UIAlertControllerStyle.alert)
-                            alert.addAction(UIAlertAction(title: "OK", style: UIAlertActionStyle.default, handler: nil))
+                            let alert = UIAlertController(title: title, message: message, preferredStyle: UIAlertController.Style.alert)
+                            alert.addAction(UIAlertAction(title: "OK", style: UIAlertAction.Style.default, handler: nil))
                             self.present(alert, animated: true, completion: nil)
                         }
                         

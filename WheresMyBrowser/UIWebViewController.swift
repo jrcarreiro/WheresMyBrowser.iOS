@@ -49,8 +49,8 @@ class UIWebViewController: UIViewController, UIWebViewDelegate {
     }
     
     func showOkAlert(title: String, message: String) {
-        let alert = UIAlertController(title: title, message: message, preferredStyle: UIAlertControllerStyle.alert)
-        alert.addAction(UIAlertAction(title: "OK", style: UIAlertActionStyle.default, handler: nil))
+        let alert = UIAlertController(title: title, message: message, preferredStyle: UIAlertController.Style.alert)
+        alert.addAction(UIAlertAction(title: "OK", style: UIAlertAction.Style.default, handler: nil))
         self.present(alert, animated: true, completion: nil)
     }
 
@@ -116,7 +116,7 @@ class UIWebViewController: UIViewController, UIWebViewDelegate {
         urlBar.text = uiWebView.request?.url?.absoluteString;
     }
     
-    func webView(_ webView: UIWebView, shouldStartLoadWith request: URLRequest, navigationType: UIWebViewNavigationType) -> Bool {
+    func webView(_ webView: UIWebView, shouldStartLoadWith request: URLRequest, navigationType: UIWebView.NavigationType) -> Bool {
         
         let requestUrl = request.url;
         
@@ -176,20 +176,20 @@ class UIWebViewController: UIViewController, UIWebViewDelegate {
     
     func showScenarioSelection() {
         
-        let scenarioActionSheet = UIAlertController(title: "Select a UIWebView scenario", message: nil, preferredStyle: UIAlertControllerStyle.actionSheet)
+        let scenarioActionSheet = UIAlertController(title: "Select a UIWebView scenario", message: nil, preferredStyle: UIAlertController.Style.actionSheet)
         
-        let scenario1Action = UIAlertAction(title: "Scenario 1", style: UIAlertActionStyle.default) { (action) in
+        let scenario1Action = UIAlertAction(title: "Scenario 1", style: UIAlertAction.Style.default) { (action) in
             self.loadScenario1()
         }
         
-        let scenario2Action = UIAlertAction(title: "Scenario 2", style: UIAlertActionStyle.default) { (action) in
+        let scenario2Action = UIAlertAction(title: "Scenario 2", style: UIAlertAction.Style.default) { (action) in
             self.loadScenario2()
         }
         
-        let scenario3Action = UIAlertAction(title: "Scenario 3", style: UIAlertActionStyle.default) { (action) in            self.loadScenario3()
+        let scenario3Action = UIAlertAction(title: "Scenario 3", style: UIAlertAction.Style.default) { (action) in            self.loadScenario3()
         }
         
-        let scenario4Action = UIAlertAction(title: "Scenario 4", style: UIAlertActionStyle.default) { (action) in            self.loadScenario4()
+        let scenario4Action = UIAlertAction(title: "Scenario 4", style: UIAlertAction.Style.default) { (action) in            self.loadScenario4()
         }
         
         let cancelAction = UIAlertAction(title: "Cancel", style: .cancel, handler: { (action) in

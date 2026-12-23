@@ -67,8 +67,8 @@ class WKWebViewController: UIViewController, WKUIDelegate, WKNavigationDelegate 
     }
     
     func showOkAlert(title: String, message: String) {
-        let alert = UIAlertController(title: title, message: message, preferredStyle: UIAlertControllerStyle.alert)
-        alert.addAction(UIAlertAction(title: "OK", style: UIAlertActionStyle.default, handler: nil))
+        let alert = UIAlertController(title: title, message: message, preferredStyle: UIAlertController.Style.alert)
+        alert.addAction(UIAlertAction(title: "OK", style: UIAlertAction.Style.default, handler: nil))
         self.present(alert, animated: true, completion: nil)
     }
     
@@ -148,17 +148,17 @@ class WKWebViewController: UIViewController, WKUIDelegate, WKNavigationDelegate 
     
     func showScenarioSelection() {
         
-        let scenarioActionSheet = UIAlertController(title: "Select a WKWebView scenario", message: nil, preferredStyle: UIAlertControllerStyle.actionSheet)
+        let scenarioActionSheet = UIAlertController(title: "Select a WKWebView scenario", message: nil, preferredStyle: UIAlertController.Style.actionSheet)
         
-        let scenario1Action = UIAlertAction(title: "Scenario 1", style: UIAlertActionStyle.default) { (action) in
+        let scenario1Action = UIAlertAction(title: "Scenario 1", style: UIAlertAction.Style.default) { (action) in
             self.loadScenario1()
         }
         
-        let scenario2Action = UIAlertAction(title: "Scenario 2", style: UIAlertActionStyle.default) { (action) in
+        let scenario2Action = UIAlertAction(title: "Scenario 2", style: UIAlertAction.Style.default) { (action) in
             self.loadScenario2()
         }
         
-        let scenario3Action = UIAlertAction(title: "Scenario 3", style: UIAlertActionStyle.default) { (action) in
+        let scenario3Action = UIAlertAction(title: "Scenario 3", style: UIAlertAction.Style.default) { (action) in
             self.loadScenario3()
         }
         
