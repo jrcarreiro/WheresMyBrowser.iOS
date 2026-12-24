@@ -18,6 +18,7 @@
 		CCD213041FF2AB4A000B0D87 /* WKWebViewPreferencesManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD213031FF2AB4A000B0D87 /* WKWebViewPreferencesManager.swift */; };
 		CCD213061FF2AFDD000B0D87 /* JavaScriptBridgeMessageHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD213051FF2AFDD000B0D87 /* JavaScriptBridgeMessageHandler.swift */; };
 		CCDF50151FEA9A63005170F5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCDF50141FEA9A63005170F5 /* AppDelegate.swift */; };
+		CCD4A0012B00000100A27E01 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD4A0012B00000200A27E01 /* SceneDelegate.swift */; };
 		CCDF50191FEA9A63005170F5 /* WKWebViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCDF50181FEA9A63005170F5 /* WKWebViewController.swift */; };
 		CCDF501C1FEA9A63005170F5 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CCDF501A1FEA9A63005170F5 /* Main.storyboard */; };
 		CCDF501E1FEA9A63005170F5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CCDF501D1FEA9A63005170F5 /* Assets.xcassets */; };
@@ -51,6 +52,7 @@
 		CCD213051FF2AFDD000B0D87 /* JavaScriptBridgeMessageHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JavaScriptBridgeMessageHandler.swift; sourceTree = "<group>"; };
 		CCDF50111FEA9A63005170F5 /* WheresMyBrowser.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WheresMyBrowser.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CCDF50141FEA9A63005170F5 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		CCD4A0012B00000200A27E01 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		CCDF50181FEA9A63005170F5 /* WKWebViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WKWebViewController.swift; sourceTree = "<group>"; };
 		CCDF501B1FEA9A63005170F5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		CCDF501D1FEA9A63005170F5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -109,6 +111,7 @@
 			children = (
 				CCDF503E1FEE6435005170F5 /* web */,
 				CCDF50141FEA9A63005170F5 /* AppDelegate.swift */,
+				CCD4A0012B00000200A27E01 /* SceneDelegate.swift */,
 				CC0FABEA1FF407BD00A3D705 /* UIWebViewController.swift */,
 				CCDF50181FEA9A63005170F5 /* WKWebViewController.swift */,
 				CCD213031FF2AB4A000B0D87 /* WKWebViewPreferencesManager.swift */,
@@ -245,6 +248,7 @@
 			files = (
 				CCDF50191FEA9A63005170F5 /* WKWebViewController.swift in Sources */,
 				CCDF50151FEA9A63005170F5 /* AppDelegate.swift in Sources */,
+				CCD4A0012B00000100A27E01 /* SceneDelegate.swift in Sources */,
 				CCD213061FF2AFDD000B0D87 /* JavaScriptBridgeMessageHandler.swift in Sources */,
 				CCE2286F1FF96CD20052C2CE /* AboutViewController.swift in Sources */,
 				CCDF50371FEAA91E005170F5 /* DocumentationViewController.swift in Sources */,
@@ -342,7 +346,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -393,7 +397,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
@@ -409,11 +413,11 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = "";
 				INFOPLIST_FILE = WheresMyBrowser/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.authenticationfailure.WheresMyBrowser;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -426,11 +430,11 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = "";
 				INFOPLIST_FILE = WheresMyBrowser/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.authenticationfailure.WheresMyBrowser;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -443,9 +447,10 @@
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = WheresMyBrowserTests/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.authenticationfailure.WheresMyBrowserTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WheresMyBrowser.app/WheresMyBrowser";
 			};
@@ -459,9 +464,10 @@
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = WheresMyBrowserTests/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.authenticationfailure.WheresMyBrowserTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WheresMyBrowser.app/WheresMyBrowser";
 			};
